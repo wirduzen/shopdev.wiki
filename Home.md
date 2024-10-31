@@ -1,4 +1,1 @@
-Welcome to the shopdev wiki!
-
-
-this is a test
+You can find a list of all shopdev options [here](https://github.com/wirduzen/shopdev/wiki/Options).
