@@ -1,0 +1,1 @@
+Most Shopdev options have a default value, which is set to allow for a "turnkey" configuration. 
